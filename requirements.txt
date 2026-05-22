@@ -1,0 +1,7 @@
+youtube-transcript-api>=0.6.2
+click>=8.1.7
+rich>=13.7.0
+# LLM SDKs. Both are optional at runtime — if you only use one provider,
+# uninstalling the other won't break anything.
+anthropic>=0.39.0
+openai>=1.50.0
